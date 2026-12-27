@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <defs>
+    <linearGradient id="planet" x2=".7" y2="1">
+      <stop stop-color="#eee5ff"/><stop offset="1" stop-color="#9972ed"/>
+    </linearGradient>
+    <mask id="cut">
+      <rect width="48" height="48" fill="white"/>
+      <path d="M3 36 Q27 30 45 9" stroke="black" stroke-width="4" fill="none"/>
+    </mask>
+  </defs>
+  <circle cx="23" cy="24" r="15.3" fill="url(#planet)" mask="url(#cut)"/>
+  <path d="M8 26C-14 49 44 22 45 12Q45 9 37 11" stroke="#cebaff" stroke-width="1.9" stroke-linecap="round" fill="none"/>
+  <path fill="#e8dcff" d="M36 0Q36 6 42 6Q36 6 36 12Q36 6 30 6Q36 6 36 0"/>
+</svg>

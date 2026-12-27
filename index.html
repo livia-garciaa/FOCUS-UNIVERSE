@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09080f">
+  <title>Focus Universe | LIMEN</title>
+  <link rel="icon" href="assets/limen.svg">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/welcome.css">
+  <script defer src="js/storage.js"></script>
+  <script defer src="js/timer.js"></script>
+  <script defer src="js/username.js"></script>
+  <script defer src="js/profiles.js"></script>
+  <script defer src="js/statistics.js"></script>
+  <script defer src="js/audio.js"></script>
+  <script defer src="js/sky.js"></script>
+  <script defer src="js/app.js"></script>
+  <script defer src="js/account.js"></script>
+</head>
+<body class="opening">
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="i-timer" viewBox="0 0 24 24"><circle cx="12" cy="14" r="8.2"/><path d="M9 2h6m-3 0v3m6 3 2-2m-8 4v4"/></symbol>
+    <symbol id="i-stats" viewBox="0 0 24 24"><path d="M4 20V12m8 8V4m8 16V9" stroke-width="2.3"/></symbol>
+    <symbol id="i-history" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2 7M3 5v6h6m3-4v6l3 2"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><path d="m9.7 3 .5-1h3.6l.8 2.6 2.4 1.3 2.6-.6 1.9 3.2-1.9 2.1v2.8l1.9 2.1-1.9 3.2-2.6-.6-2.4 1.3-.8 2.6h-3.6l-.8-2.6L7 18.1l-2.6.6-1.9-3.2 1.9-2.1v-2.8L2.5 8.5l1.9-3.2 2.6.6 2.4-1.3Z"/><circle cx="12" cy="12" r="3.3"/></symbol>
+    <symbol id="i-focus" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1" fill="currentColor"/></symbol>
+    <symbol id="i-short" viewBox="0 0 24 24"><path d="M3 9h14v6a6 6 0 0 1-6 6H9a6 6 0 0 1-6-6Zm14 1h2a3 3 0 0 1 0 6h-2M6 3v2m4-3v3m4-2v2"/></symbol>
+    <symbol id="i-long" viewBox="0 0 24 24"><path d="M21 14a9.5 9.5 0 0 1-11-11 9.4 9.4 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M6 4.8q0-2 1.8-1L20 11q1.6 1 0 2L7.8 20.2q-1.8 1-1.8-1Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4"/></symbol>
+    <symbol id="i-reset" viewBox="0 0 24 24"><path d="M3.5 10a8.7 8.7 0 1 1 1.8 7M3.5 4v6h6"/></symbol>
+    <symbol id="i-skip" viewBox="0 0 24 24"><path d="M5 5.5q0-1.5 1.3-.6l9.5 6.2q1.3.9 0 1.8l-9.5 6.2Q5 20 5 18.5ZM19 5v14"/></symbol>
+    <symbol id="i-sound" viewBox="0 0 24 24"><path d="M2 10v4m4-8v12m4-15v18m4-13v8m4-11v14m4-9v4"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="m6 15 6-6 6 6"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M3 9V4h5m8 0h5v5m0 6v5h-5m-8 0H3v-5"/></symbol>
+    <symbol id="i-shrink" viewBox="0 0 24 24"><path d="M9 3v6H3m12-6v6h6m0 6h-6v6m-6 0v-6H3"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M9 6V3h6v3m4 0-1 15H6L5 6m5 4v7m4-7v7"/></symbol>
+    <symbol id="i-mute" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3ZM16 10l5 5m0-5-5 5"/></symbol>
+    <symbol id="i-volume" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3ZM16 8q4 4 0 8m3-11q6 7 0 14"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-cancel" viewBox="0 0 24 24"><path d="M6 6l12 12M6 18 18 6"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="M3 12h17m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="7.5" r="4"/><path d="M4 21v-1a8 6 0 0 1 16 0v1"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12Q12 -3 22 12Q12 27 2 12Z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-hidden" viewBox="0 0 24 24"><path d="M3 3l18 18M9 5q7-2 13 7l-3 4M6 7l-4 5q5 9 14 7"/></symbol>
+    <symbol id="i-exit" viewBox="0 0 24 24"><path d="M10 4H4v16h6m0-8h11m-5-5 5 5-5 5"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M7 10V8a5 5 0 0 1 10 0v2m-5 4v3"/></symbol>
+  </svg>
+  <div class="sky" aria-hidden="true">
+    <canvas id="nebula"></canvas>
+    <canvas id="stars"></canvas>
+  </div>
+
+  <header hidden>
+    <div class="brand"><img src="assets/limen.svg" alt="" width="44" height="44">Focus Universe</div>
+    <nav aria-label="Principal">
+      <button data-page="timer" aria-current="page"><svg class="icon" aria-hidden="true"><use href="#i-timer"/></svg>Temporizador</button>
+      <button data-page="stats"><svg class="icon" aria-hidden="true"><use href="#i-stats"/></svg>Estatísticas</button>
+      <button data-page="history"><svg class="icon" aria-hidden="true"><use href="#i-history"/></svg>Histórico</button>
+      <button data-page="settings"><svg class="icon" aria-hidden="true"><use href="#i-settings"/></svg>Configurações</button>
+    </nav>
+    <button id="accountButton" aria-label="Meu perfil" aria-haspopup="dialog" aria-controls="accountDialog">
+      <svg class="icon" aria-hidden="true"><use href="#i-user"/></svg><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section id="welcome" aria-labelledby="welcomeTitle">
+      <div class="orbit" aria-hidden="true">
+        <div class="world"></div>
+        <svg viewBox="0 0 220 140">
+          <g transform="rotate(-21 110 70)" fill="none" stroke="#d9c8ff">
+            <path d="M66 52C-6 58 6 91 110 91S226 58 154 52" stroke-width="1.8"/>
+            <path d="M69 45C-16 55 -6 99 110 99S236 55 151 45" stroke-opacity=".45" stroke-width=".8"/>
+            <circle id="satellite" r="3.5" fill="#fff" stroke="none"/>
+          </g>
+          <path class="flare" d="M160 8Q161 19 170 20Q161 21 160 32Q159 21 150 20Q159 19 160 8"/>
+          <path class="flare" d="M48 56Q49 62 54 63Q49 64 48 70Q47 64 42 63Q47 62 48 56"/>
+        </svg>
+      </div>
+      <h1 id="welcomeTitle">Focus <span>Universe</span></h1>
+      <button class="primary" id="enter" aria-haspopup="dialog" aria-controls="accountDialog">
+        Entrar<svg class="icon" aria-hidden="true"><use href="#i-next"/></svg>
+      </button>
+    </section>
+    <section id="timer" class="page" aria-label="Temporizador" hidden>
+      <h1 class="sr-only">Temporizador do Focus Universe</h1>
+      <div class="modes" role="group" aria-label="Modo do temporizador">
+        <button data-mode="focus" aria-pressed="true"><svg class="icon" aria-hidden="true"><use href="#i-focus"/></svg>Foco</button>
+        <button data-mode="short" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-short"/></svg>Pausa curta</button>
+        <button data-mode="long" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-long"/></svg>Pausa longa</button>
+      </div>
+      <div class="dial">
+        <svg class="ring" viewBox="0 0 400 400" aria-hidden="true">
+          <defs>
+            <linearGradient id="lilac" x1="0" y1="0" x2="0.85" y2="1">
+              <stop stop-color="#e0ceff"/><stop offset=".48" stop-color="#b394ff"/><stop offset="1" stop-color="#8858ed"/>
+            </linearGradient>
+          </defs>
+          <circle class="track" cx="200" cy="200" r="194"/>
+          <circle id="progress" cx="200" cy="200" r="194" transform="rotate(-90 200 200)" pathLength="1" stroke-dasharray="1"/>
+          <circle id="tip" cx="200" cy="6" r="5.6"/>
+          <path id="ticks"/>
+        </svg>
+        <div class="readout">
+          <svg class="spark" viewBox="0 0 72 36" aria-hidden="true">
+            <path d="M36 0Q37.5 16 50 18Q37.5 20 36 36Q34.5 20 22 18Q34.5 16 36 0"/>
+            <path d="M12 14Q13 20 18 21Q13 22 12 28Q11 22 6 21Q11 20 12 14M59 7Q60 13 65 14Q60 15 59 21Q58 15 53 14Q58 13 59 7"/>
+          </svg>
+          <div id="time" role="timer" aria-label="25 minutos">25:00</div>
+          <div id="session">Sessão 1 de 4</div>
+          <div id="dots" role="img"></div>
+        </div>
+      </div>
+      <div class="actions">
+        <button id="reset" class="round" title="Reiniciar" aria-label="Reiniciar"><svg class="icon" aria-hidden="true"><use href="#i-reset"/></svg></button>
+        <button id="toggle" class="primary"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg><span>Iniciar</span></button>
+        <button id="skip" class="round" title="Pular etapa" aria-label="Pular etapa"><svg class="icon" aria-hidden="true"><use href="#i-skip"/></svg></button>
+      </div>
+    </section>
+
+    <section id="stats" class="page subpage" hidden aria-labelledby="statsTitle">
+      <h1 id="statsTitle">Estatísticas</h1>
+      <div id="metrics" class="surface"></div>
+      <div class="surface chart">
+        <h2>Foco nesta semana</h2>
+        <div id="week"></div>
+      </div>
+    </section>
+
+    <section id="history" class="page subpage" hidden aria-labelledby="historyTitle">
+      <h1 id="historyTitle">Histórico</h1>
+      <div class="surface">
+        <div class="row filters">
+          <select id="period" aria-label="Filtrar por período">
+            <option value="all">Todo o período</option>
+            <option value="today">Hoje</option>
+            <option value="week">Esta semana</option>
+            <option value="month">Este mês</option>
+            <option value="custom">Personalizado</option>
+          </select>
+          <button class="text-button" id="clear"><svg class="icon" aria-hidden="true"><use href="#i-trash"/></svg>Limpar histórico</button>
+        </div>
+        <div id="dates" class="row" hidden>
+          <label>De <input id="from" type="date"></label>
+          <label>Até <input id="to" type="date"></label>
+        </div>
+        <div id="records"></div>
+      </div>
+    </section>
+
+    <section id="settings" class="page subpage" hidden aria-labelledby="settingsTitle">
+      <h1 id="settingsTitle">Configurações</h1>
+      <div class="surface">
+        <h2>Temporizador</h2>
+        <div class="durations">
+          <label>Foco<span><input type="number" required min="1" max="180" data-key="focus"> min</span></label>
+          <label>Pausa curta<span><input type="number" required min="1" max="180" data-key="short"> min</span></label>
+          <label>Pausa longa<span><input type="number" required min="1" max="180" data-key="long"> min</span></label>
+          <label>Focos por ciclo<span><input type="number" required min="1" max="12" data-key="cycle"></span></label>
+        </div>
+        <p>As novas durações valem a partir da próxima etapa ou ao reiniciar.</p>
+        <label class="row">Iniciar a próxima etapa automaticamente<input type="checkbox" role="switch" data-key="auto"></label>
+      </div>
+      <div class="surface">
+        <h2>Áudio</h2>
+        <label class="row">Alerta ao concluir uma etapa<input type="checkbox" role="switch" data-key="alert"></label>
+        <div id="soundSettings"></div>
+      </div>
+      <div class="surface">
+        <h2>Aparência</h2>
+        <label class="row">Intensidade das animações
+          <select data-key="motion">
+            <option value="0">Desativadas</option><option value="1">Suave</option>
+            <option value="2">Moderada</option><option value="3">Alta</option>
+          </select>
+        </label>
+        <p id="reduced" hidden>A preferência do sistema por movimento reduzido está ativa. As animações estão desativadas.</p>
+      </div>
+      <p>Seu perfil, histórico e preferências ficam salvos neste navegador. Limpar os dados do site apaga essas informações.</p>
+      <button id="defaults" class="text-button"><svg class="icon" aria-hidden="true"><use href="#i-reset"/></svg>Restaurar configurações padrão</button>
+    </section>
+  </main>
+
+  <footer>
+    <div class="credit"><div><strong>LIMEN</strong> <span>— Lab Criativo</span></div>Lívia Garcia</div>
+    <div class="utilities" hidden>
+      <div class="sound-picker">
+        <button id="soundButton" aria-expanded="false" aria-controls="soundPanel" aria-label="Som ambiente">
+          <svg class="icon" aria-hidden="true"><use href="#i-sound"/></svg><span>Som ambiente</span><svg class="icon" aria-hidden="true"><use href="#i-up"/></svg>
+        </button>
+        <div id="soundPanel" class="surface" hidden></div>
+      </div>
+      <button id="fullscreen" aria-label="Tela cheia" title="Tela cheia"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></button>
+    </div>
+  </footer>
+  <template id="audioControls">
+    <label class="row">Som ambiente
+      <select data-key="ambience">
+        <option value="off">Desativado</option><option value="rain">Chuva suave</option>
+        <option value="white">Ruído branco</option><option value="brown">Ruído marrom</option>
+        <option value="space">Atmosfera espacial</option>
+      </select>
+    </label>
+    <div class="row">
+      <button class="mute" aria-label="Silenciar ambiente" title="Silenciar ambiente"><svg class="icon" aria-hidden="true"><use href="#i-volume"/></svg></button>
+      <input type="range" min="0" max="100" data-key="volume" aria-label="Volume do ambiente">
+      <span class="percentage"></span>
+    </div>
+  </template>
+  <dialog id="confirmation" aria-labelledby="question" aria-describedby="explanation">
+    <form method="dialog">
+      <h2 id="question"></h2>
+      <p id="explanation"></p>
+      <div class="dialog-actions">
+        <button value="cancel" autofocus><svg class="icon" aria-hidden="true"><use href="#i-cancel"/></svg>Cancelar</button>
+        <button class="primary" value="ok"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span></span></button>
+      </div>
+    </form>
+  </dialog>
+  <dialog id="accountDialog" aria-labelledby="accountTitle">
+    <button id="closeAccount" aria-label="Fechar" type="button"><svg class="icon" aria-hidden="true"><use href="#i-cancel"/></svg></button>
+    <div class="account-heading">
+      <img src="assets/limen.svg" alt="" width="46" height="46">
+      <h2 id="accountTitle">Entrar</h2>
+    </div>
+    <form id="accountForm" method="dialog">
+      <p id="accountIntro"></p>
+      <label id="nameRow" hidden>Nome ou apelido
+        <input id="displayName" maxlength="40" autocomplete="nickname" placeholder="Como quer ser chamado?" disabled>
+      </label>
+      <label for="username">Nome de usuário</label>
+      <input id="username" autocomplete="username" autocapitalize="none" spellcheck="false" required aria-describedby="userGuide userError">
+      <small id="userGuide" hidden>De 3 a 24 caracteres. Use letras, números e os sinais <b>- _ .</b> sem espaços.</small>
+      <small id="userError" role="alert"></small>
+      <label for="password">Senha</label>
+      <div class="password-field">
+        <input type="password" id="password" autocomplete="current-password" maxlength="128" required>
+        <button type="button" id="reveal" aria-label="Mostrar senha"><svg class="icon" aria-hidden="true"><use href="#i-eye"/></svg></button>
+      </div>
+      <label id="purposeRow" hidden>Para que você vai usar o Focus Universe?
+        <select id="purpose" required disabled>
+          <option value="">Selecione uma opção</option>
+          <option>Estudos</option><option>Trabalho</option><option>Estudos e trabalho</option>
+          <option>Leitura</option><option>Projetos pessoais</option><option>Organização da rotina</option><option>Outro</option>
+        </select>
+      </label>
+      <label id="copyRow" class="row" hidden>
+        <span>Copiar meu histórico de visitante<small>Apenas para sessões suas de uma versão anterior. A cópia original permanecerá no navegador.</small></span>
+        <input id="copyHistory" type="checkbox">
+      </label>
+      <p class="privacy"><svg class="icon" aria-hidden="true"><use href="#i-lock"/></svg><span id="localNote"></span></p>
+      <button id="submitAccount" type="submit" class="primary">
+        <svg class="icon" aria-hidden="true"><use href="#i-user"/></svg><span>Entrar</span>
+      </button>
+      <button id="switchAccount" type="button" class="text-button">Criar cadastro</button>
+    </form>
+    <div id="profileInfo" hidden>
+      <p id="identity"></p>
+      <div class="profile-summary">
+        <h3>Último foco concluído</h3>
+        <p id="lastFocus"></p>
+        <button class="text-button" id="myHistory"><svg class="icon" aria-hidden="true"><use href="#i-history"/></svg>Ver meu histórico</button>
+      </div>
+      <p id="saveStatus"></p>
+      <button id="logout" class="primary"><svg class="icon" aria-hidden="true"><use href="#i-exit"/></svg>Sair do perfil</button>
+      <button id="discardProfile" class="text-button" hidden>Sair e descartar alterações não salvas</button>
+    </div>
+    <p role="alert" id="accountError"></p>
+  </dialog>
+  <div id="notice" role="status"></div>
+  <noscript>Ative o JavaScript para usar o Focus Universe.</noscript>
+</body>
+</html>

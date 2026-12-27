@@ -1,0 +1,23 @@
+@media (hover: hover) {
+  button:enabled:hover { color: white; background-color: #ffffff0e }
+  nav button:enabled:hover, .text-button:enabled:hover { background: none; color: white }
+  button.primary:enabled:hover { color: #140931; filter: brightness(1.1) }
+  .round:enabled:hover { border-color: var(--light); background: #312348 }
+}
+@media (prefers-reduced-motion: no-preference) {
+  body:not(.still) button, body:not(.still) input::after {
+    transition: background-color .2s, color .2s, border-color .2s, filter .2s, transform .2s;
+  }
+  body:not(.still) button:enabled:active { transform: scale(.97) }
+  body:not(.still) .page, body:not(.still) #soundPanel { animation: appear .28s ease-out }
+  body:not(.still) #nebula { animation: illuminate .7s ease-out }
+  body:not(.still) #progress { transition: stroke-dashoffset .35s linear }
+}
+@keyframes appear {
+  from { opacity: 0; transform: translateY(5px) }
+  to { opacity: 1; transform: translateY(0) }
+}
+@keyframes illuminate {
+  from { opacity: 0 }
+  to { opacity: 1 }
+}
