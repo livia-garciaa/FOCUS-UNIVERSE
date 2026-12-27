@@ -1,9 +1,37 @@
-# Focus Universe
+<div align="center">
 
-**LIMEN — Lab Criativo**  
-Direção criativa de Lívia Garcia
+<a href="https://github.com/livia-garciaa"><img src="https://raw.githubusercontent.com/livia-garciaa/livia-garciaa/main/limen-banner.png" width="560" alt="LIMEN · Lab Criativo"></a>
 
-Focus Universe é um temporizador Pomodoro para organizar períodos de estudo e descanso. A tela principal mantém o tempo em destaque sobre uma nebulosa desenhada no navegador. O histórico e as estatísticas ficam em telas separadas.
+# ✦ FOCUS UNIVERSE ✦
+
+Um temporizador Pomodoro para alternar entre foco e descanso sob um céu de estrelas.
+
+**LIMEN · Lab Criativo** &nbsp;·&nbsp; Direção criativa de Lívia Garcia &nbsp;·&nbsp; 2026
+
+[**✧ Acessar o projeto**](https://livia-garciaa.github.io/FOCUS-UNIVERSE/) &nbsp;·&nbsp; [**Ver código-fonte**](https://github.com/livia-garciaa/FOCUS-UNIVERSE/tree/main) &nbsp;·&nbsp; [**Baixar ZIP**](https://github.com/livia-garciaa/FOCUS-UNIVERSE/archive/refs/heads/main.zip)
+
+<a href="https://livia-garciaa.github.io/FOCUS-UNIVERSE/docs/apresentacao/demonstracao.mp4"><img src="docs/apresentacao/preview.jpg" width="850" alt="Abertura do Focus Universe com um planeta em órbita sobre o horizonte iluminado"></a>
+
+[▶ Assistir à demonstração (9,6 s · Full HD)](https://livia-garciaa.github.io/FOCUS-UNIVERSE/docs/apresentacao/demonstracao.mp4) · [Arquivo MP4](docs/apresentacao/demonstracao.mp4)
+
+<sub>Captura do projeto em execução · Full HD (1920 × 1080) · Demonstração sem áudio</sub>
+
+</div>
+
+## ✧ Por dentro do Focus Universe
+
+<table align="center">
+<tr>
+  <td align="center"><a href="docs/apresentacao/temporizador.jpg"><img src="docs/apresentacao/temporizador.jpg" alt="Relógio de 25 minutos com opções de foco, pausa curta e pausa longa" width="420"></a><br><sub>Temporizador</sub></td>
+  <td align="center"><a href="docs/apresentacao/estatisticas.jpg"><img src="docs/apresentacao/estatisticas.jpg" alt="Tempo de foco e gráfico das sessões da semana" width="420"></a><br><sub>Estatísticas</sub></td>
+</tr>
+<tr>
+  <td align="center"><a href="docs/apresentacao/historico.jpg"><img src="docs/apresentacao/historico.jpg" alt="Sessões concluídas hoje com horário e duração" width="420"></a><br><sub>Histórico</sub></td>
+  <td align="center"><a href="docs/apresentacao/configuracoes.jpg"><img src="docs/apresentacao/configuracoes.jpg" alt="Ajustes de duração, som ambiente e animações" width="420"></a><br><sub>Configurações</sub></td>
+</tr>
+</table>
+
+---
 
 ## Como abrir
 
@@ -12,12 +40,6 @@ Focus Universe é um temporizador Pomodoro para organizar períodos de estudo e 
 3. Use o mesmo navegador e o mesmo endereço ao retornar. Ao abrir arquivos locais, a forma de guardar dados varia entre navegadores. Evite renomear ou mudar a pasta se já tiver um perfil.
 
 O projeto usa HTML, CSS e JavaScript puro. Os recursos estão na própria pasta. Não há instalação de pacotes, compilação ou servidor de cadastro. Para estudar o código, também é possível abrir a pasta no VS Code e usar a extensão Live Server.
-
-## Como guardar no GitHub
-
-Envie o conteúdo da pasta **FOCUS-UNIVERSE** ao repositório, mantendo o `index.html` na raiz junto de `assets`, `css`, `js` e `README.md`. O repositório pode servir apenas para guardar o código.
-
-Para disponibilizar uma página navegável, o [GitHub Pages](https://docs.github.com/pt/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site) é opcional. Em um repositório compatível, abra **Settings → Pages**, escolha **Deploy from a branch**, selecione a branch que contém os arquivos e a pasta **/(root)**. Salve e use o endereço que o próprio GitHub indicar.
 
 ## Abertura, cadastro e retorno
 
@@ -65,6 +87,7 @@ Os filtros de histórico aceitam hoje, semana atual, mês atual e intervalo pers
 ```text
 FOCUS-UNIVERSE/
 ├── index.html
+├── docs/apresentacao/    # Capturas de tela e demonstração em MP4
 ├── css/
 │   ├── style.css
 │   ├── animations.css
@@ -141,5 +164,7 @@ As fontes variáveis locais usam o subconjunto latino distribuído pelo Fontsour
 
 - **Inter** · Copyright 2020 The Inter Project Authors. [Licença incluída](assets/fonts/OFL-inter.txt).
 - **Space Grotesk** · Copyright 2020 The Space Grotesk Project Authors. [Licença incluída](assets/fonts/OFL-space-grotesk.txt).
+
+As capturas e o vídeo em `docs/apresentacao/` mostram o aplicativo em execução com um perfil fictício e sessões de exemplo.
 
 A licença do código e dos demais recursos do projeto ainda não foi definida. As licenças acima se aplicam às respectivas fontes.
